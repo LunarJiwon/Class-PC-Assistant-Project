@@ -1,0 +1,11 @@
+﻿Install service from elevated PowerShell:
+powershell -ExecutionPolicy Bypass -File .\scripts\install-student-service.ps1
+
+Replace an existing service after updating CCS.exe:
+powershell -ExecutionPolicy Bypass -File .\scripts\install-student-service.ps1 -ForceReinstall
+
+Apply service recovery and optionally remove student accounts from local Administrators:
+powershell -ExecutionPolicy Bypass -File .\scripts\harden-student-pc.ps1 -InstallService -StudentUserNames "student01","student02"
+
+Uninstall service from elevated PowerShell:
+powershell -ExecutionPolicy Bypass -File .\scripts\uninstall-student-service.ps1

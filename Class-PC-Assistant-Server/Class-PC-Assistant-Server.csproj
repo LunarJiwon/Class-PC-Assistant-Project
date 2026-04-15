@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <StartupObject>ClassroomControl.Wpf.Program</StartupObject>
+    <AssemblyName>Classroom-Control-Wpf-Net8</AssemblyName>
+    <RootNamespace>ClassroomControl.Wpf</RootNamespace>
+    <WindowsSdkPackageVersion>10.0.26100.1</WindowsSdkPackageVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ApplicationDefinition Remove="**\*.xaml" />
+    <Page Remove="**\*.xaml" />
+    <Compile Remove="obj\**\*.cs" />
+    <Compile Remove="build_obj\**\*.cs" />
+    <None Remove="obj\**" />
+    <None Remove="build_obj\**" />
+    <Content Remove="obj\**" />
+    <Content Remove="build_obj\**" />
+  </ItemGroup>
+</Project>
